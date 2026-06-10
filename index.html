@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Football World</title>
+<style>
+body{
+font-family: Arial, sans-serif;
+background:#f4f4f4;
+text-align:center;
+margin:0;
+padding-bottom: 60px;
+}
+
+header{
+background:green;
+color:white;
+padding:20px;
+}
+
+.card{
+background:white;
+margin:20px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+/* ለውጤት ማሳያ የተለየ ስታይል */
+.live-score {
+background: #222;
+color: #fff;
+padding: 10px;
+border-radius: 5px;
+display: inline-block;
+margin: 5px;
+font-weight: bold;
+}
+
+/* ለፎቶዎች የተሰራ ስታይል */
+.player-img {
+width: 100%;
+max-width: 150px;
+height: auto;
+border-radius: 50%;
+margin: 10px;
+border: 3px solid green;
+}
+
+.player-container {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+}
+
+.player-box {
+margin: 10px;
+}
+
+/* የበስተታች ማውጫ (Footer) */
+footer {
+background: #333;
+color: white;
+padding: 15px;
+position: relative;
+bottom: 0;
+width: 100%;
+}
+
+footer a {
+color: #1eb81e;
+text-decoration: none;
+margin: 0 10px;
+font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>⚽ Football World</h1>
+<p>Welcome to my football website</p>
+</header>
+
+<!-- 1. የቀጥታ ውጤቶች (Live Scores) -->
+<div class="card">
+<h2>🔴 Live Matches</h2>
+<div class="live-score">Arsenal 2 - 1 Chelsea</div>
+<div class="live-score">Real Madrid 3 - 2 Barcelona</div>
+</div>
+
+<div class="card">
+<h2>Latest Football News</h2>
+<p>Real Madrid, Barcelona, Manchester United and more...</p>
+</div>
+
+<!-- 2. የተጫዋቾች ፎቶ (Top Players with Images) -->
+<div class="card">
+<h2>Top Players</h2>
+<div class="player-container">
+    <div class="player-box">
+        <img class="player-img" src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=500" alt="Football">
+        <p>Mbappe</p>
+    </div>
+    <div class="player-box">
+        <img class="player-img" src="https://images.unsplash.com/photo-1543351611-58f69d7c1781?w=500" alt="Football">
+        <p>Haaland</p>
+    </div>
+</div>
+</div>
+
+<!-- 3. የማህበራዊ ሚዲያ ሊንኮች (Footer) -->
+<footer>
+<p>© 2026 Football World. All rights reserved.</p>
+<p>Follow Us: <a href="#">Telegram</a> | <a href="#">Facebook</a> | <a href="#">YouTube</a></p>
+</footer>
+
+</body>
+</html>
+
